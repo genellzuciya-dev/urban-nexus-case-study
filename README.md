@@ -90,7 +90,7 @@ Known limitations are documented rather than hidden. For example, the business r
 - **pandas, GeoPandas** for data engineering and spatial joins
 - **statsmodels** for count models
 - **Leaflet** for the self-contained map explorer
-- **NVIDIA Nemotron** (open weight) served locally through **Ollama**, behind an OpenAI-compatible interface so the model can be swapped without changing the system
+- **NVIDIA Nemotron** (open weight), behind an OpenAI-compatible interface so the model can be swapped without changing the system. Nemotron 3 Super, served through a hosted provider, writes the chatbot wording today. Nemotron 3 Nano is kept as the base model for governed adapter training (Phase 6). Earlier baselines ran locally through Ollama
 - A declarative layer registry that drives the explorer build, with versioned, timestamped outputs
 
 ## Roadmap
@@ -100,8 +100,8 @@ Known limitations are documented rather than hidden. For example, the business r
 | 1. Platform foundation | Data acquired, cleaned and joined; analytic frame locked; reproducible pipelines and validation reports | Complete |
 | 2. Construct development | Constructs defined, kept analytically separate, and tested with diagnostics | Complete |
 | 3. Governed reasoning architecture | Evidence roles, evaluation sets, rejection rules, read-only tools | Complete |
-| 4. First public vertical (coffee shops) | Deterministic chatbot calling governed tools; baseline LLM evaluations | In progress |
-| 5. Vertical expansion | Additional governed verticals, each with its own rules, tools and tests | Planned |
+| 4. First public vertical (coffee shops) | Deterministic chatbot calling governed tools; baseline LLM evaluations; governance rules accepted as the baseline for later verticals | Complete |
+| 5. Vertical expansion | A reusable vertical kit, then additional governed verticals chosen to cover different question types: pharmacy access, bike coverage and connectivity, reuse of long-defunct places, and library or community center access | In progress |
 | 6. Multi-vertical adaptation | Small adapter experiments evaluated against untouched test cases and deterministic baselines | Planned |
 | 7. Deployment and continued evaluation | Adapted model connected to existing tools with deterministic fallback | Planned |
 
@@ -111,9 +111,9 @@ Albuquerque faces both long-term drought and intense monsoon storms that run off
 
 ## Status
 
-- Planner Workspace: working prototype
+- Planner Workspace: working prototype. The Economic and Living Systems lenses are working; the Life-Centered Synthesis lens is in development
 - Community chatbot: in development
-- First vertical: in progress
+- First vertical (coffee shops): complete; the vertical kit and next verticals are in progress
 
 ## Documentation
 
@@ -126,7 +126,28 @@ Albuquerque faces both long-term drought and intense monsoon storms that run off
 
 ## Biological inspiration
 
-Urban Nexus is developed within the Nexus Lab Space biomimicry practice. The inspiring organism is the cord-forming wood-decay fungus *Phanerochaete velutina*, and the guiding Life's Principle is **be locally attuned and responsive**.
+Urban Nexus is developed within the Nexus Lab Space biomimicry practice.
+
+**Function:** To self-organize
+**Organism:** Namib Desert fairy circles, bare patches ringed by grass that form an evenly spaced pattern across the landscape
+
+Urban Nexus applies the same spatial logic to a city: look at all of its resources at once, see where they are pooled and where they are not, and find where they need to be distributed so that no part of the city is left less able to thrive than another.
+
+The Life's Principles behind the platform:
+
+- **Self-organize**
+- **Reshuffle information** (under *Evolve to survive*), as the mechanism that supports locally attuned feedback loops
+- **Use feedback loops** (under *Be locally attuned and responsive*)
+
+## Research partnerships
+
+Urban Nexus welcomes research partners whose methods can become governed evidence layers, for example accessibility, mobility or barrier measures at the Census block group level. A partner's metric would enter the platform as one documented layer, with its own provenance, rules and tests, alongside the existing constructs.
+
+Partnership and pilot inquiries: info@nexuslabspace.com. Collaborator hours are offered by invitation through [nexuslabspace.com](https://nexuslabspace.com/contact/?topic=collaboration#inquiry).
+
+## How to cite
+
+Zuciya, G. (2026). *Urban Nexus: A governed spatial evidence platform for collaborative civic planning* [Case study]. Nexus Lab Space LLC. https://github.com/genellzuciya-dev/urban-nexus-case-study. ORCID: [0009-0000-6367-4772](https://orcid.org/0009-0000-6367-4772)
 
 ## Contact
 
